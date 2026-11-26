@@ -1,0 +1,308 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>轻音乐阅读夜 · Soft Music Reading</title>
+    <style>
+        /* 页面整体：柔和的粉色底，内容居中 */
+        body {
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+            background: linear-gradient(135deg, #fdeef4, #fff9fc);
+            color: #4a3a41;
+            text-align: center;
+        }
+
+        /* 作业要求：除 background-color 外，其余不可修改 */
+        .page {
+            display: inline-block;
+            background-color: #FFE6EE;
+            box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+            text-align: left;
+            max-width: 720px;
+        }
+
+        /* 并集选择器：统一所有标题的颜色与字距 */
+        h1, h2, h3, h4, h5, h6 {
+            color: #8c4a63;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            font-size: 30px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            font-size: 21px;
+            line-height: 2.0;
+        }
+
+        h3 {
+            font-size: 18px;
+            line-height: 2.0;
+        }
+
+        /* 顶部标题区 */
+        .hd {
+            padding: 30px 32px 12px;
+            text-align: center;
+        }
+
+        .subtitle {
+            color: #a06a7e;
+            font-size: 13px;
+            letter-spacing: 4px;
+            line-height: 1.8;
+        }
+
+        /* 用渐变模拟分隔线，不使用 border */
+        .divider {
+            height: 1px;
+            background: linear-gradient(to right, rgba(200, 110, 150, 0), rgba(200, 110, 150, 0.55), rgba(200, 110, 150, 0));
+        }
+
+        /* 活动介绍区 */
+        .center {
+            text-align: center;
+        }
+
+        .intro {
+            padding: 6px 32px 4px;
+        }
+
+        .intro-text {
+            line-height: 2.0;
+            letter-spacing: 0.6px;
+            color: #5c4750;
+            text-indent: 2em;
+        }
+
+        /* ID 选择器：只作用于 <p id="intro">，不会影响 <h2 id="intro"> */
+        p#intro {
+            font-size: 135%;
+            font-weight: bold;
+            color: #c2416e;
+            line-height: 1.9;
+            letter-spacing: 0.5px;
+        }
+
+        /* 表格区 */
+        .section-title {
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            background-color: #fff4f8;
+            font-size: 90%;
+        }
+
+        th {
+            background-color: #f6d3e1;
+            font-weight: bold;
+            text-align: left;
+            line-height: 2.2;
+            padding: 2px 6px;
+        }
+
+        td {
+            line-height: 2.1;
+            padding: 2px 6px;
+        }
+
+        /* 斑马纹，便于阅读 */
+        table tr:nth-child(even) {
+            background-color: #ffeaf2;
+        }
+
+        /* 鼠标移入整行高亮 */
+        table tr:hover {
+            background-color: #f9d8e4;
+        }
+
+        /* 后代选择器：div 里 table 里的 a（只作用于表格内的链接） */
+        div table a {
+            font-weight: bold;
+            font-size: 110%;
+            color: #a83a62;
+            text-decoration: none;
+        }
+
+        /* 链接伪类：四种状态 */
+        a:link {
+            color: #b8557b;
+            text-decoration: none;
+        }
+
+        a:visited {
+            color: #8a6f88;
+        }
+
+        a:hover {
+            color: #e0628e;
+            text-decoration: underline;
+        }
+
+        a:active {
+            color: #4a5fa8;
+            text-decoration: underline;
+        }
+
+        /* 带类名的链接 */
+        a.red {
+            letter-spacing: 1px;
+        }
+
+        a.blue {
+            letter-spacing: 1px;
+        }
+
+        a.red:link {
+            color: #d34a6a;
+            font-weight: bold;
+        }
+
+        a.red:hover {
+            color: #a8284a;
+        }
+
+        a.blue:link {
+            color: #4a6fa5;
+            font-weight: bold;
+        }
+
+        a.blue:hover {
+            color: #2f4d7a;
+        }
+
+        /* 伪元素：段落首字放大、div 第一行强调 */
+        p::first-letter {
+            font-size: 190%;
+            color: #c45b7a;
+            font-weight: bold;
+        }
+
+        div::first-line {
+            color: #a83a62;
+            font-weight: bold;
+        }
+
+        /* 链接区 */
+        .links {
+            padding: 10px 32px 6px;
+            text-align: center;
+            letter-spacing: 1px;
+            line-height: 2.4;
+        }
+
+        /* 底部公告区 */
+        .notice {
+            padding: 8px 32px 30px;
+            font-size: 88%;
+            line-height: 1.95;
+            color: #7d626c;
+        }
+    </style>
+</head>
+<body>
+
+<div class="page">
+
+    <!-- ① 顶部标题区 -->
+    <div class="hd">
+        <h1>轻音乐阅读夜 · Soft Music Reading</h1>
+        <div class="subtitle">城市书店 · 每周五 19:30　|　第十二期</div>
+    </div>
+
+    <div class="divider"></div><br>
+
+    <!-- ② 活动介绍区 -->
+    <div class="intro">
+        <h2 id="intro" class="center">本周五，让音乐替你翻页</h2>
+
+        <p class="intro-text">
+            灯光调暗一点，唱片机转得慢一点。我们把长桌搬到窗边，铺上一条软软的毯子，
+            请你带着正在读的那本书来，剩下的交给音乐。
+        </p>
+
+        <p class="intro-text">
+            这一次的主题是轻音乐：钢琴、木吉他，再加一点点弦乐，音量低到刚好盖过街上的车声。
+            你可以读，可以发呆，也可以在音乐停下的间隙，和邻座轻轻说一句“这段真好听”。
+            我们不赶时间，也不催你翻页。
+        </p>
+
+        <p class="intro-text">
+            如果你愿意，可以在入场时把正在读的那一页折个小角，离开前写在便签上——
+            下一位坐在这个位置的人，会替你接着读下去。
+        </p>
+
+        <!-- 重要提示：由 p#intro 高亮 -->
+        <p id="intro">
+            本期席位仅 12 个，报名成功后我们会用短信轻轻提醒你，请务必留下可以联系的手机号。
+        </p>
+    </div>
+
+    <br><div class="divider"></div><br>
+
+    <!-- ③ 活动报名信息表格区 -->
+    <div class="intro">
+        <h3 class="section-title">本周报名小名单</h3>
+
+        <table>
+            <tr>
+                <th>编号</th>
+                <th>昵称</th>
+                <th>正在读的书</th>
+                <th>阅读状态</th>
+            </tr>
+            <tr>
+                <td>01</td>
+                <td><a href="https://example.com/reader/suwan">苏晚</a></td>
+                <td>《夜航西飞》</td>
+                <td>专注中</td>
+            </tr>
+            <tr>
+                <td>02</td>
+                <td><a href="https://example.com/reader/alan">阿岚</a></td>
+                <td>《小王子》</td>
+                <td>松弛中</td>
+            </tr>
+            <tr>
+                <td>03</td>
+                <td>林一</td>
+                <td>《海边的卡夫卡》</td>
+                <td>聆听中</td>
+            </tr>
+            <tr>
+                <td>04</td>
+                <td>木木</td>
+                <td>《一个人的朝圣》</td>
+                <td>专注中</td>
+            </tr>
+        </table>
+    </div>
+
+    <br><div class="divider"></div><br>
+
+    <!-- ④ 页面链接区 -->
+    <div class="links">
+        <div>
+            <a class="red" href="https://hongchenwusdnu.github.io/bookstore/job4.html">查看往期活动照片</a><br>
+            <a class="blue" href="zhang-0314-work2.html">在线咨询活动详情</a>
+        </div>
+    </div>
+
+    <br><div class="divider"></div><br>
+
+    <!-- ⑤ 底部公告区 -->
+    <div class="notice">
+        城市书店地址：济南市历下区幸福路 88 号，地铁二号线“图书城站”A 口出后步行三分钟。<br>
+        活动时间：每周五 19:30 — 21:30，20:30 之后是自由聆听时段，可以随时来、随时走。<br>
+        温馨提醒：现场不设大声交谈区，请把手机调成静音；如需提前离场，轻轻推门就好，不必打扰邻座。
+    </div>
+
+    <br>
+
+</div>
+
+</body>
+</html>
